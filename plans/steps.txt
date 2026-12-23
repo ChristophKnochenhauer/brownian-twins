@@ -1,0 +1,20 @@
+# Fewer steps: both samplers for H = 0.9 and the Brownian baseline, 50 000 images each.
+# One line holds the arguments of one call of twins-generate.
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode sde --steps 500
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode sde --steps 500
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode sde --steps 500
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode ode --steps 500
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 500
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode ode --steps 500
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode sde --steps 250
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode sde --steps 250
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode sde --steps 250
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode ode --steps 250
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 250
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode ode --steps 250
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode sde --steps 100
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode sde --steps 100
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode sde --steps 100
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode ode --steps 100
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 100
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode ode --steps 100

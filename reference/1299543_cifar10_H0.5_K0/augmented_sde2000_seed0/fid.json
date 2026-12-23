@@ -1,0 +1,8 @@
+{
+  "num_samples": 50000,
+  "split": "train",
+  "fid": {
+    "legacy_tensorflow": 5.4278276503418965,
+    "clean": 6.184517771423884
+  }
+}

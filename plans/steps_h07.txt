@@ -1,0 +1,13 @@
+# Fewer steps for the second fractional model, H = 0.7, 50 000 images each: both samplers in mode
+# sde, and the twin sampler in mode ode. The GFDM sampler in mode ode is not repeated, since it
+# fails already with 1000 steps.
+# One line holds the arguments of one call of twins-generate.
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode sde --steps 250
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler augmented --mode sde --steps 250
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode sde --steps 100
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler augmented --mode sde --steps 100
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode sde --steps 500
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler augmented --mode sde --steps 500
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 100
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 250
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 500

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# The GFDM code and its pretrained models, see scripts/setup.sh
+/external/
+/data/
+
+# Output of the runs; the values reported in the paper are in reference/
+/results/
+/logs/
+/figures/
+
+# The logs of the runs of the paper are part of the repository, also where *.log is ignored
+!/reference/logs/*.log

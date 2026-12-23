@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Brownian Twins of Fractional Diffusion Models: Code for the Numerical Experiments"
+message: "If you use this code, please cite the paper below."
+type: software
+authors:
+  - family-names: Knochenhauer
+    given-names: Christoph
+license: MIT
+repository-code: "https://github.com/ChristophKnochenhauer/brownian-twins"
+preferred-citation:
+  type: article
+  title: "Brownian Twins of Fractional Diffusion Models"
+  authors:
+    - family-names: Knochenhauer
+      given-names: Christoph
+    - family-names: Nobis
+      given-names: Gabriel
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.27802"
+  url: "https://arxiv.org/abs/2611.27802"

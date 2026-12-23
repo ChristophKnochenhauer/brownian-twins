@@ -1,0 +1,20 @@
+# The Brownian baseline with a denoising step at the end, 50 000 images each.
+#
+# The last step of the Euler sampler starts at eps = 1e-3 and adds no noise. It multiplies the
+# noise in the state by 1 - lam^2 dt / zeta^2 (with lam^2 / 2 in mode ode). For the baseline this
+# factor is close to zero only for 1000 steps (sde) and 500 steps (ode); otherwise up to several
+# grey levels of noise stay in the images. With --denoise the last step is the conditional mean of
+# the image, for every number of steps. With --num-aug 0 the twin sampler is the sampler of the
+# baseline, and --coupled gives it the noise of the existing runs of the baseline.
+# The last two lines of the baseline are controls, where the denoising step should change little,
+# as are the two lines of the fractional model, whose noise at eps is twenty times smaller.
+# One line holds the arguments of one call of twins-generate.
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode sde --steps 100
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode ode --steps 100
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode sde --steps 250
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode ode --steps 250
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode sde --steps 500
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --denoise --mode sde --steps 100
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --denoise --mode ode --steps 100
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode sde --steps 1000
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode ode --steps 500

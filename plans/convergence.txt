@@ -1,0 +1,7 @@
+# Does the Brownian baseline improve beyond 1000 steps? 50 000 images each: the baseline with
+# 2000 steps of the SDE sampler, then with the denoising step of plans/denoise.txt for 1000 steps
+# in mode ode and for 2000 steps of the SDE sampler.
+# One line holds the arguments of one call of twins-generate.
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode sde --steps 2000
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode ode --steps 1000
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler twin --coupled --denoise --mode sde --steps 2000

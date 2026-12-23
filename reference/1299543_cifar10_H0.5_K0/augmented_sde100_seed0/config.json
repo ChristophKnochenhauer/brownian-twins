@@ -1,0 +1,23 @@
+{
+  "run_id": "1299543",
+  "hurst": 0.5,
+  "num_aug": 0,
+  "version": "v4",
+  "sampler": "augmented",
+  "mode": "sde",
+  "steps": 100,
+  "eps": 0.001,
+  "n_samples": 50000,
+  "batch_size": 500,
+  "seed": 0,
+  "coupled": false,
+  "dynamics": "fvp",
+  "no_ema": false,
+  "runs_root": null,
+  "out": null,
+  "fid": [
+    "legacy_tensorflow",
+    "clean"
+  ],
+  "device": "cuda"
+}

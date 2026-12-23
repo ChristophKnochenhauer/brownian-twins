@@ -1,0 +1,8 @@
+# 1000 steps of the ODE sampler, 50 000 images each: the GFDM sampler and the twin sampler
+# with the same noise for both fractional models, and the Brownian baseline.
+# One line holds the arguments of one call of twins-generate.
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler augmented --mode ode --steps 1000
+--run-id 1299582 --hurst 0.9 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 1000
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler augmented --mode ode --steps 1000
+--run-id 1299581 --hurst 0.7 --num-aug 2 --version v5 --sampler twin --coupled --mode ode --steps 1000
+--run-id 1299543 --hurst 0.5 --num-aug 0 --version v4 --sampler augmented --mode ode --steps 1000
